@@ -1,0 +1,2 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+CPU-only; 2 intra-op threads, 1 inter-op thread.

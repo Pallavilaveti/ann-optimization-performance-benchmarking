@@ -1,0 +1,244 @@
+[
+  {
+    "experiment": "02_optimizer",
+    "winner": "adam",
+    "validation_macro_f1": 0.7935351204526434,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "relu",
+      "init": "he",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "none",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "03_activation",
+    "winner": "leaky_relu",
+    "validation_macro_f1": 0.8042598817072233,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "he",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "none",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "04_initialization",
+    "winner": "xavier",
+    "validation_macro_f1": 0.8082919576723719,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "none",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "05_architecture",
+    "winner": "256-128",
+    "validation_macro_f1": 0.8082919576723719,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "none",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "06_batch_size",
+    "winner": "64",
+    "validation_macro_f1": 0.8082919576723719,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "none",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "07_learning_rate",
+    "winner": "0.01",
+    "validation_macro_f1": 0.8082919576723719,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "none",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "08_scheduler",
+    "winner": "step",
+    "validation_macro_f1": 0.8250512719942937,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "step",
+      "l1": 0.0,
+      "l2": 0.0,
+      "early": false
+    }
+  },
+  {
+    "experiment": "09_regularization",
+    "winner": "l2",
+    "validation_macro_f1": 0.8258145595690798,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": false,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "step",
+      "l1": 0.0,
+      "l2": 0.0001,
+      "early": false
+    }
+  },
+  {
+    "experiment": "10_batch_norm",
+    "winner": "on",
+    "validation_macro_f1": 0.8479947760121006,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": true,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "step",
+      "l1": 0.0,
+      "l2": 0.0001,
+      "early": false
+    }
+  },
+  {
+    "experiment": "11_early_stopping",
+    "winner": "off",
+    "validation_macro_f1": 0.8479947760121006,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": true,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "step",
+      "l1": 0.0,
+      "l2": 0.0001,
+      "early": false
+    }
+  },
+  {
+    "experiment": "12_search",
+    "winner": "bayesian_tpe",
+    "validation_macro_f1": 0.8479947760121006,
+    "config": {
+      "hidden": [
+        256,
+        128
+      ],
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "bn": true,
+      "dropout": 0.0,
+      "lr": 0.01,
+      "batch": 64,
+      "optimizer": "adam",
+      "scheduler": "step",
+      "l1": 0.0,
+      "l2": 0.0001,
+      "early": false
+    }
+  }
+]

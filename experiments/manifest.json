@@ -1,0 +1,33 @@
+{
+  "profile": "screen",
+  "screen_train": 6000,
+  "validation": 6000,
+  "final_train": 54000,
+  "test": 10000,
+  "screen_epochs": 3,
+  "final_epochs": 5,
+  "screen_seeds": [
+    42,
+    123
+  ],
+  "final_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "threads": 2,
+  "torch": "2.6.0+cpu",
+  "optuna": "4.5.0",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tuning_trials": 4,
+  "split_seed": 2026,
+  "selection": "highest mean validation macro F1, ties alphabetical; checkpoints chosen by minimum validation loss",
+  "test_policy": "evaluation only after all choices frozen",
+  "data_md5": {
+    "train-images-idx3-ubyte.gz": "8d4fb7e6c68d591d4c3dfef9ec88bf0d",
+    "train-labels-idx1-ubyte.gz": "25c81989df183df01b3e8a0aad5dffbe",
+    "t10k-images-idx3-ubyte.gz": "bef4ecab320f06d8554ea6380940ec79",
+    "t10k-labels-idx1-ubyte.gz": "bb300cfdad3c16e7a12a480ee83cd310"
+  }
+}

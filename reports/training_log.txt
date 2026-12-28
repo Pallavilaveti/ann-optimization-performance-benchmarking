@@ -1,0 +1,66 @@
+01_baseline baseline 0.6322
+02_optimizer sgd 0.6322
+02_optimizer momentum 0.7921
+02_optimizer rmsprop 0.7529
+02_optimizer adam 0.8067
+03_activation relu 0.8067
+03_activation sigmoid 0.7885
+03_activation tanh 0.7835
+03_activation leaky_relu 0.8082
+04_initialization he 0.8082
+04_initialization xavier 0.8177
+04_initialization normal 0.7905
+05_architecture 128 0.8082
+05_architecture 256-128 0.8177
+05_architecture 256-128-64 0.8065
+06_batch_size 32 0.8096
+06_batch_size 64 0.8177
+06_batch_size 128 0.8021
+06_batch_size 256 0.8085
+07_learning_rate 0.0001 0.7294
+07_learning_rate 0.001 0.8025
+07_learning_rate 0.01 0.8177
+07_learning_rate 0.1 0.7512
+08_scheduler none 0.8177
+08_scheduler step 0.8274
+08_scheduler cosine 0.8203
+09_regularization none 0.8274
+09_regularization l1 0.8207
+09_regularization l2 0.8264
+09_regularization dropout 0.8112
+10_batch_norm off 0.8274
+10_batch_norm on 0.8471
+11_early_stopping off 0.8471
+11_early_stopping on 0.8471
+12_search pre_search 0.8471
+12_search grid_0 0.8471
+12_search grid_1 0.8403
+12_search grid_2 0.8406
+12_search grid_3 0.8237
+12_search random_0 0.8471
+12_search random_1 0.8237
+12_search random_2 0.8403
+12_search random_3 0.8237
+12_search bayesian_tpe_0 0.8471
+12_search bayesian_tpe_1 0.8471
+12_search bayesian_tpe_2 0.8471
+12_search bayesian_tpe_3 0.8237
+FINAL baseline 42 0.830459331160679
+FINAL optimized 42 0.8911465431287595
+FINAL pruned_20 42 0.8924442407406208
+FINAL pruned_40 42 0.8904003425828538
+FINAL pruned_60 42 0.8625819916376679
+FINAL int8 42 0.8919936404399987
+FINAL baseline 123 0.8301225130398346
+FINAL optimized 123 0.8867210300276025
+FINAL pruned_20 123 0.8877574916392443
+FINAL pruned_40 123 0.8843983193679904
+FINAL pruned_60 123 0.8730351961860052
+FINAL int8 123 0.8865682082108215
+FINAL baseline 2026 0.8300083664135066
+FINAL optimized 2026 0.8927414022561664
+FINAL pruned_20 2026 0.8914748761917437
+FINAL pruned_40 2026 0.8879443978515352
+FINAL pruned_60 2026 0.8619964857275507
+FINAL int8 2026 0.891810734562297
+COMPLETE
